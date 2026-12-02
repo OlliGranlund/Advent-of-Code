@@ -26,4 +26,4 @@ keyValsArr.splice(keyValsArr.length - keyAnswerCount, keyAnswerCount).forEach(ar
     }
 });
 
-console.log(`0102: ${total}`);
+ 
